@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box Shadow and Text Shadow</title>
+    <style>
+        .container{
+            display:flex;
+        }
+        .card{
+            padding:23px 12px;
+            margin:23px 12px;
+            background-color: blanchedalmond;
+            /* box-sizing is used to add a shadow to the box  */
+            /* box-sizing: offset-x offset-y color; */
+            /* box-sizing: offset-x offset-y blur-radius color; */
+            /* box-sizing: offset-x offset-y blur-radius spread-radius color */
+            box-shadow:8px 6px red;
+            box-shadow:11px 8px 10px 2px cyan;
+        }
+        .card h2{
+            text-shadow: 4px 3px 2px white;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card" id="card-1">
+            <h2>card-1</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. A pariatur harum doloremque molestias quasi deleniti repellendus. Quos libero tempore nihil, fugiat unde magni esse. Mollitia consectetur reprehenderit, necessitatibus explicabo eos, voluptate deserunt eius perferendis molestias suscipit, alias hic autem corporis?</p>
+        </div>
+        <div class="card" id="card-2">
+            <h2>card-2</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. A pariatur harum doloremque molestias quasi deleniti repellendus. Quos libero tempore nihil, fugiat unde magni esse. Mollitia consectetur reprehenderit, necessitatibus explicabo eos, voluptate deserunt eius perferendis molestias suscipit, alias hic autem corporis?</p>
+        </div>
+        <div class="card" id="card-3">
+            <h2>card-3</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. A pariatur harum doloremque molestias quasi deleniti repellendus. Quos libero tempore nihil, fugiat unde magni esse. Mollitia consectetur reprehenderit, necessitatibus explicabo eos, voluptate deserunt eius perferendis molestias suscipit, alias hic autem corporis?</p>
+        </div>
+    </div>
+</body>
+</html>

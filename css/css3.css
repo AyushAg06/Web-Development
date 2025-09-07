@@ -1,0 +1,15 @@
+/* first type of representing color  */
+#first{
+    color:white;
+    background-color: red;
+}
+/* Second type of representing color  */
+#second{
+    color:rgb(129, 97, 205);
+    background-color: rgb(104, 19, 88);
+}
+/* Third type of representing color   */
+#third{
+    color:#a5f00e;
+    background-color:#f06c0e;
+}

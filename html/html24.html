@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex-box </title>
+    <style>
+        .container{
+            height:750px;
+            width:100%;
+            border:2px solid black;
+            /* initialize the container as a flex box  */
+            display:flex;
+            /* flex property for flex container  */
+            /* flex-direction is in row form by default */
+            flex-direction: column;
+            flex-direction: row-reverse;
+            flex-direction: column-reverse;
+            flex-direction: row;
+            /* flex wrap is used to wrap the elements when we decrease the size of the screem  */
+            flex-wrap: wrap;
+            /* allign the elements at the center of the webpage */
+            justify-content: center;
+            /* alligns the elements by adding even spaces btw them leaving the starting and ending portions */
+            justify-content:space-between;
+            /* alligns the elements by adding even spaces btw them including the starting and ending portions */
+            justify-content: space-evenly;
+            /* alligns the elements by adding even spaces btw the elements corresponding to the other elements */
+            justify-content: space-around;
+            /* aligns the items at the center of the webpage */
+            align-items: center;
+            /* align the items at the end of the web page  */
+            align-items: flex-end;
+            /* align the items at the start of the web page  */
+            align-items: flex-start;/*default*/
+            /* align the items in such a way that when the webpage is contracted then also it maintains the distance  */
+            align-self:stretch;
+        }
+        .items{
+            background-color: tomato;
+            height:100px;
+            width:100px;
+            border:2px solid green;
+            margin:4px;
+            padding:4px;
+        }
+        #box1{
+            order:3;
+            flex-shrink: 2;
+            flex-basis: 150px;
+        }
+        #box2{
+            order:4;
+            flex-grow: 3;
+        }
+        #box3{
+            order:7;
+
+
+        }
+
+    </style>
+</head>
+
+<body>
+    <h3>This webpage will teach you everything about Flexbox</h3>
+    <div class="container">
+        <div class="items" id="box1">First Box</div>
+        <div class="items" id="box2">Second Box</div>
+        <div class="items" id="box3">Third Box</div>
+        <div class="items" id="box4">Fourth Box</div>
+        <div class="items" id="box5">Fifth Box</div>
+        <div class="items" id="box6">Sixth Box</div>
+    </div>
+</body>
+
+</html>

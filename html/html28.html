@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attributes and nth-child pseudo selectors</title>
+    <style>
+        .container{
+            display:block;
+            width:100px;
+            margin:auto;
+        }
+        input{
+            display:block;
+            margin:6px;
+        }
+        input[type='text']{
+            padding:4px 14px;
+            border:2px solid blue;
+        }
+        a[target]{
+            color:orchid;
+            font-size:44px;
+        }
+        a[target='_self']{
+            color:cadetblue;
+            font-size:23px;
+        }
+        input[type='email']{
+            color:red;
+            border:2px solid yellow;
+        }
+        li:nth-child(3){
+            color:aquamarine;
+        }
+        li:nth-child(2n+0){
+            color:darkorange;
+        }
+        li:nth-child(odd){
+            color:deepskyblue;
+        }
+        /* li:nth-child(even){
+            color:gold;
+        } */
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1><a href="https://google.com" target="_blank">google</a></h1>
+        <h1><a href="https://facebook.com" target="_self">facebook</a></h1>
+        <form action="backend.php" class="form-control">
+            <input type="text" placeholder="Enter your id">
+            <input type="password" placeholder="enter your password">
+            <input type="email" placeholder="enter your email">
+            <input type="submit" value="submit">
+        </form>
+        <ul>
+            <li class="item" id="item-1">item1</li>
+            <li class="item" id="item-2">item2</li>
+            <li class="item" id="item-3">item3</li>
+            <li class="item" id="item-4">item4</li>
+            <li class="item" id="item-5">item5</li>
+            <li class="item" id="item-6">item6</li>
+            <li class="item" id="item-7">item7</li>
+            <li class="item" id="item-8">item8</li>
+        </ul>
+    </div>
+</body>
+</html>

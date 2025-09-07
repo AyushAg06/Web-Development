@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewpoint" content="width=device-width, initial-scale=1.0">
+        <title>Visibility and Z-Index</title>
+        <style>
+            .box{
+                width:150px;
+                height:150px;
+                border:2px solid black;
+            }
+            #box1{
+                background-color: blue;
+            }
+            #box2{
+                /* will hide the element and the space  */
+                display:none;
+                background-color: rgb(165, 99, 17);
+            }
+            #box3{
+                /* will hide the element and not the space  */
+                visibility: hidden;
+                background-color: chartreuse;
+            }
+            #box4{
+                background-color: crimson;
+                position:relative;
+                top: 49px;
+                z-index: 35;
+            }
+            #box5{
+                background-color: burlywood;
+                position:relative;
+                top: 14px;
+                z-index: 165;
+            }
+        </style>
+    <body>
+        <div class="box" id="box1"></div>
+        <div class="box" id="box2"></div>
+        <div class="box" id="box3"></div>
+        <div class="box" id="box4"></div>
+        <div class="box" id="box5"></div>
+    </body>
+</html>

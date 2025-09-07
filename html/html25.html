@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Designs</title>
+    <style>
+        html{
+            font-size: 15px;
+        }
+        .container{
+            border:2px solid orange;
+            /* vw is used for width of the webpage its works in similar to that of percentage sign i.e suppose if we write width:50vw then it will cover 50% of the screen  */
+            width:100vw;
+            /* vh is used for height of the webpage it works in similar to that of percentage sign i.e suppose if we write height:100vh then it will cover 50% of the screen  */
+            height:100vh;
+            text-align: center;
+
+            font-size:5px;
+        }
+        .box-1{
+            /* em is used to set its size based on the parent size it multiply its size with the parents size to form the resultant size font-size-25px; */
+            font-size: 5em;
+            /* for padding using em its size is determined by multiplying its size with the font-size and the parents size  padding-75px*/
+            padding:3em;
+        }
+        .box-2{
+            /* for rem it set its size based on the root size i.e html size it multiply its size with the html given size to forn its value font-size-45px  */
+            font-size: 3rem;
+            /* for padding it its size based on the root size i.e html size it multiply its size with the html given size to forn its value padding-45px  */
+            padding:3rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h3 class="box-1">This is the First line</h3>
+        <h3 class="box-2">This is the Second line</h3>
+        <h3 class="box-3">This is the Third line</h3>
+    </div>
+</body>
+</html>

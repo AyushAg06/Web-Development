@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>More on Selectors</title>
+    <style>
+        h{
+            color:white;
+            background-color: aqua;
+            text-align: center;
+            font-weight: bold;
+        }
+        /* this will change the style of the once that are present inside div the p  */
+        div p{
+            color:blue;
+            background-color: burlywood;
+            font-weight: bolder;
+        }
+        div li{
+            list-style: none;
+        }
+        /* this will change the style of the once that are present inside div then li and then p  */
+        div li p{
+            color:black;
+            background-color: blueviolet;
+        }
+        /* this will change the style of the once that are present inside div  */
+        div > p{
+            color:chartreuse;
+            background-color: aquamarine;
+        }
+        /* this will change the style of the once that have the above siblings as div  */
+        div + p{
+            color:crimson;
+            background-color: goldenrod;
+        }
+    </style>
+</head>
+<body>
+    <h3>The Web-page is based on more on selectors</h3>
+    <div class="container">
+        <div class="row">
+            <ul>
+                <li class="items"><p>This is a paragraph inside li and this is not a direct child of div. It will not get affected</p></li>
+            </ul>
+            <p>This is the second paragraph and it will get affected bcz it is the direct child of div</p>
+        </div>
+        <p>this is the third paragraph and it will get affected as it is also a direct child</p>
+    </div>
+    <p>this is the fourth paragraph and it will not get affected as it is not a parent child of div</p>
+</body>
+</html>

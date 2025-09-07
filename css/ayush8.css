@@ -1,0 +1,41 @@
+*{
+    box-sizing: border-box;
+}
+.container{
+    background-color:blueviolet;
+    width:750px;
+    border:5px solid greenyellow;
+    border-radius:14px;
+    padding:12px 3px;
+    margin:6px auto;
+}
+.item{
+    background-color: chartreuse;
+    border:3px solid black;
+    border-radius:3px;
+    padding:12px 15px;
+    margin-top:3px;
+    margin-bottom:5px
+}
+#cricket{
+    float:left;
+    width:50%;
+}
+#football{
+    float:right;
+    width:50%;
+}
+#basketball{
+    clear:both;
+    width:100%;
+}
+#tennis{
+    clear:both;
+    width:100;
+}
+p,h3{
+    text-align:center
+}
+h1{
+    text-align:center;
+}

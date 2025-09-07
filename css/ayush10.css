@@ -1,0 +1,26 @@
+.container{
+    color: deeppink;
+    background-color: chartreuse;
+    width: 650px;
+    height: 200px;
+    border:4px double palevioletred;
+    border-radius: 4px;
+    padding-left: 40px;
+    padding-top: 20px;
+    padding-bottom:15px ;
+    padding-right:30px ;
+    margin-top:40px ;
+    margin-bottom: 38px;
+    margin-left: 300px;
+    margin-right: 100px;
+    box-sizing: border-box;
+}
+#first{
+    padding-left: 150px ;
+}
+#second{
+    padding-left: 150px;
+}
+#third{
+    padding-left: 150px;
+}

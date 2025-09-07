@@ -1,0 +1,30 @@
+.container{
+    color:chartreuse;
+    background-color: rgb(67, 15, 239);
+    width:600px;
+    height:250px;
+    border:5px solid red;
+    /* padding:100px; */
+    padding-top:60px;
+    padding-bottom:70px;
+    padding-right:50px;
+    padding-left:60px; 
+    /* The above statements can also be represented in this formats */
+    /* padding:60px 50px 70px 60px;padding=top,right,bottom,left */
+    /* padding:30px 60px;padding=top/bottom,left/right */
+    /* margin:100px; */
+    margin-top: 60px;
+    margin-right:60px;
+    margin-bottom:60px;
+    margin-left: 60px;
+    box-sizing:border-box;
+}
+#first{
+    padding-left: 80px;
+}
+#third{
+    padding-left:100px;
+}
+#second{
+    padding-left:100px;
+}

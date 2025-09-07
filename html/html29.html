@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Before and after pseudo selectors</title>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <style>
+        body{
+            margin: 0px;
+            padding: 0px;
+            color:whitesmoke;
+            background-color: black;
+        }
+        header::before{
+            background:url('https://1.bp.blogspot.com/-7dVEfo-4z5w/YMi1T2TCzMI/AAAAAAAABoQ/lXMdAU8tAt0dJl4lUArP8ENfsob3Te62QCLcBGAsYHQ/s1335/IMG_20210615_171007.jpg') no-repeat center center/cover;
+            content:"";
+            position:absolute;
+            top:0;
+            left:0;
+            width:100%;
+            height:100%;
+            z-index:-1;
+            opacity:0.3;
+        }
+        li{
+            list-style: none; 
+            padding:34px 23px;
+        }
+        .navigation{
+            font-size: 20px;
+            font-family: "Dancing Script", cursive;
+            display:flex;
+        }
+        section{
+            margin: 3px 23px;
+            font-family: "Dancing Script", cursive;
+            display:flex;
+            flex-direction: column;
+            height: 350px;
+            text-align:center;
+            justify-content: center;
+        }
+        p{
+            text-align:center;
+        }
+        h2{
+            font-size: 30px;
+        }
+        /* the written item will be printed after the section portion  */
+        section::after{
+            content:"you need to study different variety of questions in order to study the questions";
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <ul class="navigation">
+                <li class="items">Home</li>
+                <li class="items">About</li>
+                <li class="items">Services</li>
+                <li class="items">Contacts</li>
+            </ul>
+        </nav>
+    </header>
+    <section>
+        <h2>Welcome to the Coding World</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Corrupti reprehenderit corporis fugit aspernatur cum harum eligendi dolore sit, facere iure provident officia laboriosam suscipit maiores quis dolor non, fugiat a. Suscipit, reiciendis in eaque neque incidunt possimus laboriosam quam natus.</p>
+    </section>
+</body>
+</html>

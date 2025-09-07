@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creating a navigation menu</title>
+    <style>
+        body{
+            background-color: black;
+        }
+        .navbar{
+            /* color:blue; */
+            background-color: rgb(177, 18, 18);
+            border-radius: 18px;
+        }
+        .navbar ul{
+            overflow:auto;
+        }
+        .navbar li{
+            float: left;
+            list-style: none;
+            margin:8px 7px;
+        }
+        .navbar li a{
+            padding: 4px 12px;
+            text-decoration: none;
+        }
+        .navbar li a:hover{
+            color:aquamarine;
+        }
+        .search{
+            float: right;
+            color:aliceblue;
+            padding: 8px 36px;
+        }
+        .navbar input{
+            border:1px solid black;
+            border-radius: 6px;
+            padding:3px 10px;
+            width:150px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Contact us</a></li>
+                <div class="search">
+                    <input type="text" name="search" id="search" placeholder="Search the Website">
+                </div>
+            </ul>
+        </nav>
+    </header>
+</body>
+</html>

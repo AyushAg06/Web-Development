@@ -1,0 +1,49 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Ubuntu', sans-serif;
+}
+.container {
+    background-color: rgb(179, 234, 14);
+    width:850px;
+    border:5px solid goldenrod;
+    border-radius: 4px;
+    margin:5px auto;
+    padding:2px 40px;
+}
+.item{
+    background-color: aqua;
+    border:4px solid black;
+    padding:12px 3px;
+    margin-top:12px;
+    margin-bottom:12px;
+}
+#fruit{
+    float:right;
+    width:48%;
+}
+#computer{
+    float:left;
+    width:48%;
+}
+#stationary{
+    /* clear:left; */
+    /* clear:right; */
+    clear:both;
+    width:100%;
+}
+#glasses{
+    clear:both;
+    width:90%;
+}
+p,h3{
+    /* text-align: right; */
+    /* text-align:left; */
+    text-align:center;
+}
+h1 {
+    margin: 23px auto;
+    width: 459px;
+    text-align:center;
+}

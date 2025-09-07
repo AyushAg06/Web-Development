@@ -1,0 +1,51 @@
+<!DOCTYPE HTML>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewpoint" content="width=device-width,initial-scale=1.0">
+        <title>styling links and buttons</title>
+        <style>
+            .container{
+                background-color: chocolate;
+                border: 3px solid black;
+                border-radius: 78px;
+                padding:34px;
+                margin:34px auto;
+                width:500px;
+            }
+            .btn{
+                background-color:aquamarine;
+                border:none;
+                padding:6px;
+                cursor:pointer;
+                font-size:12px;
+                border-radius: 8px;
+            }
+            a{
+                text-decoration: none;
+            }
+            a:hover{
+                color:blanchedalmond;
+                background-color: black;
+            }
+            a:active{
+                background-color: blue;
+            }
+            /* a:visited{
+                background-color: cadetblue;
+            } */
+            .btn:hover{
+                background-color: cornflowerblue;
+            }
+            
+        </style>
+    </head>
+    <body>
+        <div class="container" id="cont1">
+            <h3>This is the heading</h3>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Velit aut repellendus delectus soluta eaque sapiente, ut earum adipisci vitae eum numquam quis omnis obcaecati, nostrum perspiciatis atque voluptates tempore saepe id facere sed. Nihil aliquam laboriosam cupiditate ad, in possimus!</p>
+            <a href="https://google.com" target="blank" class="btn">Read more</a>
+            <button class="btn">contact us</button>
+        </div>
+    </body>
+</html>

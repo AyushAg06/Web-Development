@@ -1,0 +1,32 @@
+#first{
+    background-color: blueviolet;
+    height:100px;
+    width:300px;
+    border-width: 4px;
+    border-color: rgb(69, 197, 18);
+    border-style:double;
+    border-radius: 6px;
+}
+#second{
+    color:antiquewhite;
+    background-color:darkmagenta;
+    height:100px;
+    width:350px;
+    border-top: 2px solid green;
+    border-left: 3px solid violet;
+    border-right: 4px solid blue;
+    border-bottom: 4px solid red;
+    border-top-left-radius: 3px;
+    border-top-right-radius: 4px;
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 6px;
+}
+#third{
+    color:brown;
+    height: 200px;
+    width:300px;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgrQwyklh0xanH_2dLNJI4eO3SXer8K51Okw&usqp=CAU);
+    border:2px solid orangered;
+    background-repeat: no-repeat;
+    /* background-position:centre centre ; */
+}
