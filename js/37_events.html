@@ -1,0 +1,34 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+ </head>
+ <body>
+    <div>
+        <ul id="images">
+            <li><img width="200px" height="200px" id="lion" src="https://images.pexels.com/photos/46795/lion-big-cat-predator-safari-46795.jpeg" alt="Lion"></li>
+            <li><img width="200px" height="200px" src="https://images.pexels.com/photos/2649841/pexels-photo-2649841.jpeg" alt="tiger" id="tiger"></li>
+            <li><img width="200px" height="200px" src="https://images.pexels.com/photos/2100047/pexels-photo-2100047.jpeg" alt="reptile" id="reptile"></li>
+            <li><img width="200px" height="200px" src="https://images.pexels.com/photos/612964/pexels-photo-612964.jpeg" alt="python" id="python"></li>
+        </ul>
+    </div>
+    <script>
+        // document.querySelector('#images').addEventListener('click',function(event){
+        //     alert(`This is a image.`)
+        // });
+        // document.querySelector('#reptile').addEventListener('click',function(event){
+        //     alert(`This is a reptile.`);
+        //     event.stopPropagation();
+        // })
+        document.getElementById('images').addEventListener('click',function(e){
+            if(e.target.tagName==='IMG')
+            {
+                let removeLi=e.target.parentNode;
+                removeLi.remove();
+            }
+        });
+    </script>
+ </body>
+ </html>

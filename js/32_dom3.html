@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="background-color: black;color:whitesmoke;">
+    <ul class="language">
+        <li>JavaScript</li>
+    </ul>
+</body>
+<script>
+    // add Element
+    function addlanguage(langName){
+        const li=document.createElement('li');
+        li.innerHTML=`${langName}`
+        document.querySelector('.language').appendChild(li);
+    }
+    addlanguage("java");
+    addlanguage("C++");
+    function addoptilanguage(langName){
+        const li=document.createElement('li');
+        li.appendChild(document.createTextNode(langName));
+        document.querySelector('.language').appendChild(li);
+    }
+    addoptilanguage('Go');
+    addoptilanguage('first');
+
+    // edit element 
+    const secondLang=document.querySelector("li:nth-child(2)");
+    secondLang.innerHTML='Python';
+    // const newli=document.createElement('li');
+    // newli.textContent='Python';
+    // secondLang.replaceWith(newli);
+
+    // remove element 
+    const lastlang=document.querySelector('li:last-child')
+    lastlang.remove();
+</script>
+</html>
